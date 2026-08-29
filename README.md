@@ -18,7 +18,7 @@
 
 <p>
 I'm interested in <strong>Artificial Intelligence, Machine Learning, Data Science,
-Computer Vision, Generative AI</strong> and Software Development.
+Computer Vision, Generative AI  and Software Development.</strong>
 </p>
 
   <p>
