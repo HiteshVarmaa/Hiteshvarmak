@@ -5,7 +5,7 @@
   <h3>Data Science × AI × Creativity</h3>
 
   <p>
-    CSE (Data Science) Student • AI/ML Enthusiast • Developer • Creative Thinker
+    CSE (Data Science) Student • AI/ML Enthusiast • Developer 
   </p>
 
   <br>
